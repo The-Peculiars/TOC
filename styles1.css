@@ -3,6 +3,7 @@ body{
 }
 .title {
 	color: GoldenRod;
+	background: Clear
 	border:4pt solid Indigo
 }
 .links:hover {
