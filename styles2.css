@@ -1,0 +1,11 @@
+body{
+  padding: 25px;
+}
+.title {
+	color: GoldenRod;
+	background: Black;
+	border:4pt solid Indigo
+}
+.links:hover {
+	background: darkorchid;
+}
